@@ -1,7 +1,7 @@
-:HL["/_next/static/chunks/1nt0byt7l1ewz.css","style"]
+:HL["/_next/static/chunks/425s74qjz8_af.css","style"]
 :HC["/",""]
-:HL["/_next/static/chunks/19un1s9jx0myf.css","style"]
+:HL["/_next/static/chunks/1wn_9phj2gvw_.css","style"]
 :HL["/covers/apples.webp","image",{"fetchPriority":"high"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"section","t":"d","k":"apples","s":["style-guide"]},"h":131168,"c":"$Q2"}]]
-0:{"b":"vEmlw2nChn_xOonQZHurq","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"IkO_OOF29NvkS2UVlC9pk","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
