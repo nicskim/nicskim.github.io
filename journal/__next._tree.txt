@@ -1,7 +1,8 @@
-:HL["/_next/static/chunks/1qmzsxxl6w_x1.css","style"]
+:HL["/_next/static/chunks/2y4f6nfwexjp_.css","style"]
 :HC["/",""]
-:HL["/_next/static/chunks/0cwt4-rujl6k8.css","style"]
+:HL["/_next/static/chunks/35q6lhosd2cq-.css","style"]
+:HL["/covers/garden.webp","image",{"fetchPriority":"high"}]
 :HL["/covers/reading.webp","image",{"fetchPriority":"high"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"section","t":"d","k":"journal","s":["events","style-guide"]},"h":131168,"c":"$Q2"}]]
-0:{"b":"hrUwk9Atilj6oEXX8M05E","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"vin_TmNSbOt3WRa6ORCId","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
