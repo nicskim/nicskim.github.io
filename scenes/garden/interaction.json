@@ -1,0 +1,165 @@
+{
+  "lookLimits": {
+    "yawDeg": 8,
+    "pitchDeg": 4
+  },
+  "enterAt": 0.76,
+  "path": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0.022,
+      0.004,
+      -0.18
+    ],
+    [
+      0.059,
+      0.009,
+      -0.39
+    ],
+    [
+      0.082,
+      0.016,
+      -0.57
+    ]
+  ],
+  "cameraCorridor": [
+    [
+      -0.21,
+      0
+    ],
+    [
+      0.33,
+      0
+    ],
+    [
+      0.34,
+      -0.8
+    ],
+    [
+      -0.14,
+      -0.8
+    ]
+  ],
+  "groundBounds": [
+    [
+      0.31,
+      0.78
+    ],
+    [
+      0.51,
+      0.748
+    ],
+    [
+      0.65,
+      0.8
+    ],
+    [
+      0.76,
+      0.978
+    ],
+    [
+      0.19,
+      0.978
+    ]
+  ],
+  "hotspots": [
+    {
+      "id": "tree",
+      "label": "The tree",
+      "section": "Apples",
+      "title": "In the shade",
+      "body": "The biggest tree in the courtyard makes a good place to pause. The apples have their own notes, from the very crisp to the ones I wouldn’t buy twice.",
+      "link": "Open the apple notes",
+      "href": "/apples/",
+      "uv": [
+        0.275,
+        0.411
+      ],
+      "depth": 9.4,
+      "radius": 0.045
+    },
+    {
+      "id": "pots",
+      "label": "The blue pot",
+      "section": "Recipes",
+      "title": "Blue and white",
+      "body": "The pots mark the edge of the path. If you’d rather be in the kitchen, the recipe cards are just around the corner.",
+      "link": "Browse recipes",
+      "href": "/recipes/",
+      "uv": [
+        0.251,
+        0.803
+      ],
+      "depth": 5.96,
+      "radius": 0.026
+    },
+    {
+      "id": "hoop",
+      "label": "The child with the hoop",
+      "section": "Events",
+      "title": "Jean in the courtyard",
+      "body": "Monet’s son Jean is playing with a hoop. The Events gallery is where I keep notes on going out and having people over.",
+      "link": "Visit the Events gallery",
+      "href": "/events/#section-content",
+      "uv": [
+        0.462,
+        0.743
+      ],
+      "depth": 4.65,
+      "radius": 0.023
+    },
+    {
+      "id": "doorway",
+      "label": "The doorway",
+      "section": "Journal",
+      "title": "By the doorway",
+      "body": "Camille is standing among the vines. My journal is the quieter corner of the site.",
+      "link": "Read the journal",
+      "href": "/journal/",
+      "uv": [
+        0.811,
+        0.574
+      ],
+      "depth": 8.4,
+      "radius": 0.025
+    },
+    {
+      "id": "window",
+      "label": "The window",
+      "section": "About",
+      "title": "A look inside",
+      "body": "A little more about me and why I started Nicole’s Notes.",
+      "link": "Read about the project",
+      "href": "/about/",
+      "uv": [
+        0.703,
+        0.447
+      ],
+      "depth": 10.85,
+      "radius": 0.02
+    }
+  ],
+  "discoveries": {
+    "hoopTaps": 3,
+    "doorwayMs": 5000,
+    "skyMs": 4000
+  },
+  "arrival": [
+    {
+      "atMs": 300,
+      "name": "petals"
+    },
+    {
+      "atMs": 720,
+      "name": "pins"
+    },
+    {
+      "atMs": 1150,
+      "name": "bunny"
+    }
+  ]
+}

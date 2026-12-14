@@ -1,0 +1,32 @@
+{
+  "lut": "monet-grade.png",
+  "palette": "palette.json",
+  "air": [
+    0.5019607843137255,
+    0.592156862745098,
+    0.7058823529411765
+  ],
+  "groundShadow": [
+    0.43529411764705883,
+    0.4549019607843137,
+    0.4470588235294118
+  ],
+  "sun": {
+    "direction": [
+      -0.53,
+      0.74,
+      0.41
+    ],
+    "color": "#c7c8bc",
+    "intensity": 0.38,
+    "estimate": "upper left/front; pot rims and left roof edge appear brighter. Approximation for matching new assets, not a historical light measurement."
+  },
+  "radiusPx": {
+    "desktop": 5,
+    "mobile": 3
+  },
+  "gradeStrength": 0.77,
+  "brushStrength": 0.105,
+  "canvasStrength": 0.011,
+  "atmosphereStrength": 0.065
+}

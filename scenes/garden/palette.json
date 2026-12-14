@@ -1,0 +1,26 @@
+{
+  "method": "16-cluster k-means++ on downsized IIIF image; seed 19331153.",
+  "swatches": [
+    "#43453b",
+    "#525645",
+    "#505d65",
+    "#5f624b",
+    "#676a5d",
+    "#70734b",
+    "#6f7472",
+    "#7c7e60",
+    "#82807c",
+    "#798ca2",
+    "#8e8e83",
+    "#8097b4",
+    "#a59c86",
+    "#8ca3be",
+    "#a5afb5",
+    "#c7c8bc"
+  ],
+  "anchors": {
+    "coolShadow": "#6f7472",
+    "warmHighlight": "#c7c8bc",
+    "distantAir": "#8097b4"
+  }
+}

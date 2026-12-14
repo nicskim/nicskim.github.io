@@ -1,0 +1,51 @@
+{
+  "imageSize": [
+    1482,
+    1210
+  ],
+  "principal": [
+    0.5,
+    0.5
+  ],
+  "focalWidth": 1.17,
+  "horizon": 0.466,
+  "cameraHeightM": 1.52,
+  "horizontalFovDeg": 46.28,
+  "method": "Manual roofline, vertical jamb and receding courtyard edge overlay; no inferred lens metadata.",
+  "reference840": {
+    "roof": [
+      [
+        510,
+        149
+      ],
+      [
+        578,
+        32
+      ]
+    ],
+    "vertical": [
+      [
+        547,
+        170
+      ],
+      [
+        547,
+        317
+      ]
+    ],
+    "path": [
+      [
+        0,
+        586
+      ],
+      [
+        430,
+        512
+      ],
+      [
+        840,
+        672
+      ]
+    ]
+  }
+}

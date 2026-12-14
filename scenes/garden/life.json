@@ -1,0 +1,25 @@
+{
+  "rabbit": "rabbit-sheet.webp",
+  "butterfly": "butterfly-sheet.webp",
+  "columns": 4,
+  "rows": 4,
+  "frames": 16,
+  "cell": 120,
+  "palette": "palette.json",
+  "treeMesh": "left_trees",
+  "treeMotion": "world-space canopy sway with rooted trunk",
+  "scaleM": {
+    "rabbit": 0.256,
+    "butterfly": 0.1875
+  },
+  "shadow": [
+    0.3137254901960784,
+    0.36470588235294116,
+    0.396078431372549
+  ],
+  "rimLight": [
+    0.7603921568627451,
+    0.7584313725490196,
+    0.7054901960784313
+  ]
+}
