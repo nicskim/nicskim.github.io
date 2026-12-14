@@ -1,7 +1,7 @@
 :HL["/_next/static/chunks/1nt0byt7l1ewz.css","style"]
 :HC["/",""]
-:HL["/_next/static/chunks/2wox3en9hpvcp.css","style"]
+:HL["/_next/static/chunks/42ki69jzc1qy-.css","style"]
 :HL["/covers/events.webp","image",{"fetchPriority":"high"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"section","t":"d","k":"events","s":["style-guide"]},"h":131168,"c":"$Q2"}]]
-0:{"b":"beGyO5ioL39XBv_hSJgJM","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"MmwIEOpLxu2iQ21UHh-Xp","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
