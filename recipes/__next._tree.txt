@@ -1,0 +1,6 @@
+:HL["/_next/static/chunks/0rtev7e7f5bp4.css","style"]
+:HC["/",""]
+:HL["/covers/kitchen.webp","image",{"fetchPriority":"high"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":{"n":"section","t":"d","k":"recipes","s":["style-guide"]},"h":131168,"c":"$Q2"}]]
+0:{"b":"zbVqvreCcS4OfmyoFBhnH","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

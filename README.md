@@ -1,1 +1,3 @@
-# nicskim.github.io
+# Nicole’s Notes
+
+Public GitHub Pages site.
