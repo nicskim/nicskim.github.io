@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/2y4f6nfwexjp_.css","style"]
+:HL["/_next/static/chunks/1pzb4z5omua6m.css","style"]
 :HC["/",""]
 :HL["/_next/static/chunks/20ugdeyavvf-l.css","style"]
 :HL["/covers/garden.webp","image",{"fetchPriority":"high"}]
@@ -6,4 +6,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"event","t":"d","k":"a-table-for-friends","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"events","h":262240,"c":"$Q2"}]]
-0:{"b":"vin_TmNSbOt3WRa6ORCId","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"i6UTNSFFal_6N1fAQFgDz","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
