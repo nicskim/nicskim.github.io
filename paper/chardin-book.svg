@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 286 166">
+<title>Painted olive recipe book on linen</title>
+<defs>
+ <linearGradient id="cloth" x2=".84" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#7c795a"/><stop offset=".29" stop-color="#63634a"/><stop offset=".63" stop-color="#575740"/><stop offset="1" stop-color="#373b2d"/></linearGradient>
+ <linearGradient id="paper" x1=".1" y1="0" x2=".88" y2="1"><stop stop-color="#9a8a68"/><stop offset=".42" stop-color="#c5b592"/><stop offset=".72" stop-color="#b6a484"/><stop offset="1" stop-color="#7c6e53"/></linearGradient>
+ <linearGradient id="ribbon" x2=".66" y2="1"><stop stop-color="#9b6d51"/><stop offset=".51" stop-color="#915d45"/><stop offset="1" stop-color="#583d30"/></linearGradient>
+ <filter id="soft" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="2.3"/></filter>
+ <filter id="pigment" x="-8%" y="-14%" width="116%" height="128%" color-interpolation-filters="sRGB">
+  <feTurbulence type="fractalNoise" baseFrequency=".065 .128" numOctaves="3" seed="37" result="bristle"/>
+  <feDisplacementMap in="SourceGraphic" in2="bristle" scale="4.1" xChannelSelector="R" yChannelSelector="G" result="rough"/>
+  <feColorMatrix in="bristle" type="matrix" values=".27 0 0 0 .29 .25 0 0 0 .27 .19 0 0 0 .23 0 0 0 .45 0" result="color"/>
+  <feComposite in="color" in2="rough" operator="in" result="wash"/>
+  <feBlend in="wash" in2="rough" mode="soft-light"/>
+  <feGaussianBlur stdDeviation=".36"/>
+ </filter>
+ <path id="upper" d="M16 95 Q17 91 25 86 L81 23 Q85 18 96 18 L217 27 Q225 28 228 35 L266 81 Q270 87 260 91 L70 119 Q62 120 56 117 Z"/>
+ <clipPath id="edges"><use href="#upper"/></clipPath>
+</defs>
+<path d="M13 111 77 43 218 48 282 105 275 124 105 150 53 143Z" fill="#332c26" opacity=".37" filter="url(#soft)"/>
+<path d="m16 100 59 28 188-32-2 12-191 33-57-24z" fill="#3b392c" opacity=".86" filter="url(#soft)"/>
+<g filter="url(#pigment)">
+ <path d="M16 99 L63 113 267 84 266 105 Q264 110 255 111 L68 142 Q62 143 57 140 L18 119 Q10 113 16 99Z" fill="#3c3e2f"/>
+ <path d="M20 99 63 111 261 81 260 105 66 137 21 114Z" fill="url(#paper)"/>
+ <g fill="none" stroke-linecap="round">
+  <path d="m21 105 44 18 192-32m-231 19 39 18 196-32m-228 20 33 15 181-29" stroke="#6e6046" stroke-width="1.15" opacity=".66"/>
+  <path d="m70 122 142-24m-140 34 158-26" stroke="#e0ceaa" stroke-width="1.65" opacity=".61"/>
+ </g>
+ <path d="M167 103 Q172 114 173 127 Q176 136 196 150 L195 140 204 142 Q186 128 185 110 L184 102Z" fill="url(#ribbon)"/>
+ <use href="#upper" fill="url(#cloth)"/>
+ <g clip-path="url(#edges)" fill="none" stroke-linecap="round">
+  <path d="M36 98 100 30 M51 98 Q86 55 104 40 M82 88 123 39 M171 89 230 77 M190 78 217 69 M109 39l87 4 M115 49l105 6 M103 82l97-8" stroke="#a49a67" stroke-width="4" opacity=".19" filter="url(#soft)"/>
+  <path d="M16 100 61 120 264 87M82 24q8-3 21-1l109 8" stroke="#c7ae7c" stroke-width="2.4" opacity=".6"/>
+  <path d="M20 101 85 23m-55 81L93 27M42 108l63-75" stroke="#969069" stroke-width="4.4" opacity=".36"/>
+  <path d="m64 98 157-21m-102-41 91 8" stroke="#322f25" stroke-width="2.2" opacity=".22"/>
+ </g>
+ <path d="m109 57 58-5 28 18-70 10-18-15z" fill="#b3a381" opacity=".72"/>
+ <path d="m109 59 56-5 23 14-61 9-16-11" stroke="#d8c59b" opacity=".46" stroke-width="1.5" fill="none"/>
+ <path d="m127 63 36-4m-31 9 27-4" stroke="#645342" stroke-width="1.7" opacity=".67" stroke-linecap="round"/>
+</g>
+</svg>
