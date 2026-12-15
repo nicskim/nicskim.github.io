@@ -5,4 +5,4 @@
 :HL["/covers/reading.webp","image",{"fetchPriority":"high"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"section","t":"d","k":"journal","s":["events","style-guide"]},"h":131168,"c":"$Q2"}]]
-0:{"b":"9sGjskXB77c3WQ0EMRdd5","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"iCpy3Q1i5xBnN43Plt6nN","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
