@@ -5,4 +5,4 @@
 :HL["/covers/flowers.webp","image",{"fetchPriority":"high"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"section","t":"d","k":"about","s":["events","style-guide"]},"h":131168,"c":"$Q2"}]]
-0:{"b":"b_H9ohLOEdQfHCdQcJShN","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"SpqBWuMKKd4qCJmWI4m79","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
