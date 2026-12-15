@@ -1,8 +1,8 @@
 :HL["/_next/static/chunks/1-kcj9n_g1y4d.css","style"]
 :HC["/",""]
-:HL["/_next/static/chunks/0muo-k4g-3dxo.css","style"]
+:HL["/_next/static/chunks/2gj0_hjm8a5gm.css","style"]
 :HL["/covers/garden.webp","image",{"fetchPriority":"high"}]
 :HL["/covers/apples.webp","image",{"fetchPriority":"high"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"section","t":"d","k":"apples","s":["events","style-guide"]},"h":131168,"c":"$Q2"}]]
-0:{"b":"iCpy3Q1i5xBnN43Plt6nN","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"b_H9ohLOEdQfHCdQcJShN","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

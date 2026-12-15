@@ -13,28 +13,28 @@
   <feBlend in="wash" in2="rough" mode="soft-light"/>
   <feGaussianBlur stdDeviation=".36"/>
  </filter>
- <path id="upper" d="M16 95 Q17 91 25 86 L81 23 Q85 18 96 18 L217 27 Q225 28 228 35 L266 81 Q270 87 260 91 L70 119 Q62 120 56 117 Z"/>
+ <path id="upper" d="M27 100 Q23 97 29 91 L78 64 Q84 60 95 58 L225 31 Q234 28 239 34 L263 58 Q267 63 260 66 L63 119 Q55 121 49 117 Z"/>
  <clipPath id="edges"><use href="#upper"/></clipPath>
 </defs>
-<path d="M13 111 77 43 218 48 282 105 275 124 105 150 53 143Z" fill="#332c26" opacity=".37" filter="url(#soft)"/>
-<path d="m16 100 59 28 188-32-2 12-191 33-57-24z" fill="#3b392c" opacity=".86" filter="url(#soft)"/>
+<path d="M18 107 78 70 226 37 278 68 277 90 83 145 43 137Z" fill="#332c26" opacity=".37" filter="url(#soft)"/>
+<path d="m24 101 39 20 199-54 1 14-197 56-44-24z" fill="#3b392c" opacity=".86" filter="url(#soft)"/>
 <g filter="url(#pigment)">
- <path d="M16 99 L63 113 267 84 266 105 Q264 110 255 111 L68 142 Q62 143 57 140 L18 119 Q10 113 16 99Z" fill="#3c3e2f"/>
- <path d="M20 99 63 111 261 81 260 105 66 137 21 114Z" fill="url(#paper)"/>
+ <path d="M26 98 L56 109 263 59 266 78 Q264 82 256 85 L65 137 Q59 139 52 135 L26 119 Q20 112 26 98Z" fill="#3c3e2f"/>
+ <path d="M29 97 61 114 261 60 262 77 62 132 29 114Z" fill="url(#paper)"/>
  <g fill="none" stroke-linecap="round">
-  <path d="m21 105 44 18 192-32m-231 19 39 18 196-32m-228 20 33 15 181-29" stroke="#6e6046" stroke-width="1.15" opacity=".66"/>
-  <path d="m70 122 142-24m-140 34 158-26" stroke="#e0ceaa" stroke-width="1.65" opacity=".61"/>
+  <path d="m27 104 33 18 200-55m-230 41 31 17 198-54m-226 43 29 15 185-51" stroke="#6e6046" stroke-width="1.15" opacity=".66"/>
+  <path d="m70 120 145-40m-143 47 172-47" stroke="#e0ceaa" stroke-width="1.65" opacity=".61"/>
  </g>
- <path d="M167 103 Q172 114 173 127 Q176 136 196 150 L195 140 204 142 Q186 128 185 110 L184 102Z" fill="url(#ribbon)"/>
+ <path d="M164 99 Q169 106 167 113 Q166 121 186 129 L185 124 192 124 Q179 118 180 109 L177 94Z" fill="url(#ribbon)"/>
  <use href="#upper" fill="url(#cloth)"/>
  <g clip-path="url(#edges)" fill="none" stroke-linecap="round">
-  <path d="M36 98 100 30 M51 98 Q86 55 104 40 M82 88 123 39 M171 89 230 77 M190 78 217 69 M109 39l87 4 M115 49l105 6 M103 82l97-8" stroke="#a49a67" stroke-width="4" opacity=".19" filter="url(#soft)"/>
-  <path d="M16 100 61 120 264 87M82 24q8-3 21-1l109 8" stroke="#c7ae7c" stroke-width="2.4" opacity=".6"/>
-  <path d="M20 101 85 23m-55 81L93 27M42 108l63-75" stroke="#969069" stroke-width="4.4" opacity=".36"/>
-  <path d="m64 98 157-21m-102-41 91 8" stroke="#322f25" stroke-width="2.2" opacity=".22"/>
+  <path d="M39 100 100 56 M49 104 Q87 76 111 59 M82 96 135 54 M167 81 234 62 M188 66 218 56 M114 58l82-19 M120 66l106-22 M104 86l97-26" stroke="#a49a67" stroke-width="4" opacity=".19" filter="url(#soft)"/>
+  <path d="M26 100 59 121 264 64M80 63q8-4 21-7l127-27" stroke="#c7ae7c" stroke-width="2.4" opacity=".6"/>
+  <path d="M28 96 86 60m-48 41L96 60M48 104l60-43" stroke="#969069" stroke-width="4.4" opacity=".36"/>
+  <path d="m65 104 156-39m-102-10 93-20" stroke="#322f25" stroke-width="2.2" opacity=".22"/>
  </g>
- <path d="m109 57 58-5 28 18-70 10-18-15z" fill="#b3a381" opacity=".72"/>
- <path d="m109 59 56-5 23 14-61 9-16-11" stroke="#d8c59b" opacity=".46" stroke-width="1.5" fill="none"/>
- <path d="m127 63 36-4m-31 9 27-4" stroke="#645342" stroke-width="1.7" opacity=".67" stroke-linecap="round"/>
+ <path d="m110 72 54-16 27 10-67 22-17-10z" fill="#b3a381" opacity=".72"/>
+ <path d="m109 73 55-15 22 8-60 19-16-8" stroke="#d8c59b" opacity=".46" stroke-width="1.5" fill="none"/>
+ <path d="m125 75 37-12m-30 14 27-9" stroke="#645342" stroke-width="1.7" opacity=".67" stroke-linecap="round"/>
 </g>
 </svg>
