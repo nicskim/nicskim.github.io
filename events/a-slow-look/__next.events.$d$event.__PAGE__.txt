@@ -1,39 +1,41 @@
 1:"$Sreact.fragment"
-2:"/_next/static/chunks/18bmdau1plegv.js"
-3:I[48303,["$2"],"SiteHeader"]
-4:I[87309,["$2"],"EditorialMotion"]
-5:I[39756,["$2"],"default"]
-6:I[37457,["$2"],"default"]
-7:I[22016,["$2"],""]
-10:"/_next/static/chunks/3rv6zbsus014c.js"
-11:I[29279,["$2","$10"],"EventScrapbook"]
-17:"ViewportBoundary"
-18:I[97367,["$2"],"$17"]
-19:"MetadataBoundary"
+2:"/_next/static/chunks/03qnv8h41v0-l.js"
+3:"GardenFlightRoot"
+4:I[34256,["$2"],"$3"]
+5:I[48303,["$2"],"SiteHeader"]
+6:I[87309,["$2"],"EditorialMotion"]
+7:I[39756,["$2"],"default"]
+8:I[37457,["$2"],"default"]
+9:I[22016,["$2"],""]
+12:"/_next/static/chunks/3rv6zbsus014c.js"
+13:I[29279,["$2","$12"],"EventScrapbook"]
+19:"ViewportBoundary"
 1a:I[97367,["$2"],"$19"]
-1b:"$Sreact.suspense"
-:HL["/_next/static/chunks/3dm3tgdf4xc5v.css","style"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1d:"$Sreact.suspense"
+:HL["/_next/static/chunks/3ll58355_j4a7.css","style"]
 :HL["/covers/garden.webp","image",{"fetchPriority":"high"}]
 :HL["/covers/apples.webp","image",{"fetchPriority":"high"}]
-9:X
-c:X
-c:C
-f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","article",null,{"className":"event-story painted-section","style":{"--page-art":"url(\"/covers/apples.webp\")","--page-focus":"center 54%"},"aria-labelledby":"event-story-title","children":[["$","header",null,{"className":"event-story-cover","children":[["$","div",null,{"className":"event-story-art","children":["$","img",null,{"src":"/covers/apples.webp","alt":"The Basket of Apples, by Paul Cézanne","fetchPriority":"high","style":{"objectPosition":"center 54%"}}]}],["$","div",null,{"className":"event-story-heading","children":[["$","p",null,{"className":"meta","children":["Exhibition"," · Sample exhibit"]}],["$","h1",null,{"id":"event-story-title","children":"A slow look"}],["$","p",null,{"children":"For an afternoon spent looking, then looking again."}]]}]]}],["$","div",null,{"className":"shell event-story-body","children":[["$","div",null,{"className":"event-story-nav","children":[["$","a",null,{"className":"editorial-back","href":"/events/#gallery-wall","children":"Back to the gallery"}],["$","p",null,{"className":"meta subdued","children":[["$","a",null,{"href":"https://www.artic.edu/artworks/111436","children":[["$","cite",null,{"children":"The Basket of Apples"}],", ","Paul Cézanne"]}]," · Art Institute of Chicago"]}]]}],"$undefined",["$","$L11",null,{"slug":"a-slow-look","title":"A slow look","kind":"Exhibition","summary":"For an afternoon spent looking, then looking again.","cover":{"src":"/covers/apples.webp","title":"The Basket of Apples","artist":"Paul Cézanne","source":"https://www.artic.edu/artworks/111436","position":"center 54%"},"fragments":[{"title":"First impression","note":"A place to put the one image that pulled you across the room, before you’d even looked at the label.","art":"$f:0:1:d:r:props:children:0:props:children:1:props:children:2:props:cover"},{"title":"One detail","note":"A closer crop belongs here: the little thing you’d have walked past if you hadn’t doubled back.","art":{"src":"/covers/kitchen.webp","title":"The White Tablecloth","artist":"Jean Siméon Chardin","source":"https://www.artic.edu/artworks/51577","position":"center 55%"}},{"title":"On the way out","note":"Save one thought for later. It doesn’t have to be the thing the exhibition set out to say.","art":{"src":"/covers/reading.webp","title":"Woman Reading","artist":"Édouard Manet","source":"https://www.artic.edu/artworks/14591","position":"center 39%"}}]}],"$L12"]}]]}],["$L13","$L14"],"$L15"]}],"p":"$@16","v":null,"s":"$9"}}]]
-d:[["children",{"s":{"n":"event","t":"d","k":"a-slow-look","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@e","v":"$c","s":"$9"},"c":"$Qf"}]]
-a:[["children",{"s":"events","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$c","s":"$9"},"c":"$Qd"}]]
-0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3dm3tgdf4xc5v.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/18bmdau1plegv.js","async":true}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":[["$","a",null,{"className":"skip-link button","href":"#main","children":"Skip to content"}],["$","$L3",null,{}],["$","$L4",null,{}],["$","main",null,{"id":"main","tabIndex":-1,"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","div",null,{"className":"painted-section","style":{"--page-art":"url(\"/covers/garden.webp\")","--page-focus":"center 56%"},"children":[["$","section",null,{"className":"editorial-cover","aria-labelledby":"cover-title","children":[["$","div",null,{"className":"cover-picture section-cover-picture","children":["$","img",null,{"decoding":"async","src":"/covers/garden.webp","alt":"","loading":"eager","fetchPriority":"high","style":{"objectPosition":"center 56%"}}]}],["$","div",null,{"className":"cover-copy section-cover-copy","children":[["$","h1",null,{"id":"cover-title","children":"Off the garden path"}],["$","p",null,{"children":"This page isn’t here anymore."}]]}],["$","a",null,{"className":"cover-scroll","href":"/","children":"Return to the garden"}]]}],["$","div",null,{"className":"shell","children":["$","p",null,{"className":"cover-credit meta","children":[["$","a",null,{"href":"https://www.artic.edu/artworks/16554","children":[["$","cite",null,{"children":"The Artist’s House at Argenteuil"}],", ","Claude Monet"]}]," · Art Institute of Chicago"]}]}]]}],[]]}]}],["$","footer",null,{"className":"shell site-footer","children":[["$","div",null,{"children":[["$","$L7",null,{"className":"wordmark","href":"/","children":"Nicole’s Notes"}],["$","p",null,{"className":"meta","children":["© ",2026," ","Nicole Kim"]}]]}],["$","nav",null,{"aria-label":"Footer","children":["$","ul",null,{"children":[[["$","li","recipes",{"children":["$","$L7",null,{"href":"/recipes","children":"Recipes"}]}],["$","li","journal",{"children":["$","$L7",null,{"href":"/journal","children":"Journal"}]}],["$","li","apples",{"children":["$","$L7",null,{"href":"/apples","children":"Apples"}]}],["$","li","events",{"children":["$","$L7",null,{"href":"/events","children":"Events"}]}],["$","li","about",{"children":["$","$L7",null,{"href":"/about","children":"About"}]}],["$","li","subscribe",{"children":["$","$L7",null,{"href":"/subscribe","children":"Subscribe"}]}]],["$","li",null,{"children":["$","span",null,{"className":"meta subdued","children":"RSS"}]}]]}]}]]}]]}]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"A slow look | Nicole’s Notes"}],["$","meta","1",{"name":"description","content":"For an afternoon spent looking, then looking again."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$9"}},"u":"$@1d","b":"IMwP2pmSAYeQT6EZ9l4Wb"}
-1e:I[97367,["$2"],"OutletBoundary"]
+b:X
+e:X
+e:C
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","article",null,{"className":"event-story painted-section","style":{"--page-art":"url(\"/covers/apples.webp\")","--page-focus":"center 54%"},"aria-labelledby":"event-story-title","children":[["$","header",null,{"className":"event-story-cover","children":[["$","div",null,{"className":"event-story-art","children":["$","img",null,{"src":"/covers/apples.webp","alt":"The Basket of Apples, by Paul Cézanne","fetchPriority":"high","style":{"objectPosition":"center 54%"}}]}],["$","div",null,{"className":"event-story-heading","children":[["$","p",null,{"className":"meta","children":["Exhibition"," · Sample exhibit"]}],["$","h1",null,{"id":"event-story-title","children":"A slow look"}],["$","p",null,{"children":"For an afternoon spent looking, then looking again."}]]}]]}],["$","div",null,{"className":"shell event-story-body","children":[["$","div",null,{"className":"event-story-nav","children":[["$","a",null,{"className":"editorial-back","href":"/events/#gallery-wall","children":"Back to the gallery"}],["$","p",null,{"className":"meta subdued","children":[["$","a",null,{"href":"https://www.artic.edu/artworks/111436","children":[["$","cite",null,{"children":"The Basket of Apples"}],", ","Paul Cézanne"]}]," · Art Institute of Chicago"]}]]}],"$undefined",["$","$L13",null,{"slug":"a-slow-look","title":"A slow look","kind":"Exhibition","summary":"For an afternoon spent looking, then looking again.","cover":{"src":"/covers/apples.webp","title":"The Basket of Apples","artist":"Paul Cézanne","source":"https://www.artic.edu/artworks/111436","position":"center 54%"},"fragments":[{"title":"First impression","note":"A place to put the one image that pulled you across the room, before you’d even looked at the label.","art":"$11:0:1:d:r:props:children:0:props:children:1:props:children:2:props:cover"},{"title":"One detail","note":"A closer crop belongs here: the little thing you’d have walked past if you hadn’t doubled back.","art":{"src":"/covers/kitchen.webp","title":"The White Tablecloth","artist":"Jean Siméon Chardin","source":"https://www.artic.edu/artworks/51577","position":"center 55%"}},{"title":"On the way out","note":"Save one thought for later. It doesn’t have to be the thing the exhibition set out to say.","art":{"src":"/covers/reading.webp","title":"Woman Reading","artist":"Édouard Manet","source":"https://www.artic.edu/artworks/14591","position":"center 39%"}}]}],"$L14"]}]]}],["$L15","$L16"],"$L17"]}],"p":"$@18","v":null,"s":"$b"}}]]
+f:[["children",{"s":{"n":"event","t":"d","k":"a-slow-look","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@10","v":"$e","s":"$b"},"c":"$Q11"}]]
+c:[["children",{"s":"events","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3ll58355_j4a7.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/03qnv8h41v0-l.js","async":true}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L4",null,{"children":[["$","a",null,{"className":"skip-link button","href":"#main","children":"Skip to content"}],["$","$L5",null,{}],["$","$L6",null,{}],["$","main",null,{"id":"main","tabIndex":-1,"children":["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}],"notFound":[["$","div",null,{"className":"painted-section","style":{"--page-art":"url(\"/covers/garden.webp\")","--page-focus":"center 56%"},"children":[["$","section",null,{"className":"editorial-cover","aria-labelledby":"cover-title","children":[["$","div",null,{"className":"cover-picture section-cover-picture","children":["$","img",null,{"decoding":"async","src":"/covers/garden.webp","alt":"","loading":"eager","fetchPriority":"high","style":{"objectPosition":"center 56%"}}]}],["$","div",null,{"className":"cover-copy section-cover-copy","children":[["$","h1",null,{"id":"cover-title","children":"Off the garden path"}],["$","p",null,{"children":"This page isn’t here anymore."}]]}],["$","a",null,{"className":"cover-scroll","href":"/","children":"Return to the garden"}]]}],["$","div",null,{"className":"shell","children":["$","p",null,{"className":"cover-credit meta","children":[["$","a",null,{"href":"https://www.artic.edu/artworks/16554","children":[["$","cite",null,{"children":"The Artist’s House at Argenteuil"}],", ","Claude Monet"]}]," · Art Institute of Chicago"]}]}]]}],[]]}]}],["$","footer",null,{"className":"shell site-footer","children":[["$","div",null,{"children":[["$","$L9",null,{"className":"wordmark","href":"/","children":"Nicole’s Notes"}],["$","p",null,{"className":"meta","children":["© ",2026," ","Nicole Kim"]}]]}],["$","nav",null,{"aria-label":"Footer","children":["$","ul",null,{"children":[[["$","li","recipes",{"children":["$","$L9",null,{"href":"/recipes","children":"Recipes"}]}],["$","li","journal",{"children":["$","$L9",null,{"href":"/journal","children":"Journal"}]}],["$","li","apples",{"children":["$","$L9",null,{"href":"/apples","children":"Apples"}]}],["$","li","events",{"children":["$","$L9",null,{"href":"/events","children":"Events"}]}],["$","li","about",{"children":["$","$L9",null,{"href":"/about","children":"About"}]}],["$","li","subscribe",{"children":["$","$L9",null,{"href":"/subscribe","children":"Subscribe"}]}]],["$","li",null,{"children":["$","span",null,{"className":"meta subdued","children":"RSS"}]}]]}]}]]}]]}]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"A slow look | Nicole’s Notes"}],["$","meta","1",{"name":"description","content":"For an afternoon spent looking, then looking again."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1e","v":null,"s":"$b"}},"u":"$@1f","b":"hoSM7NX3dXMalGnpOQYvq"}
+20:I[97367,["$2"],"OutletBoundary"]
 :HL["/_next/static/chunks/20ugdeyavvf-l.css","style"]
-12:["$","a",null,{"className":"editorial-back","href":"/events/#gallery-wall","children":"Back to the gallery"}]
-13:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/20ugdeyavvf-l.css","precedence":"next"}]
-14:["$","script","script-0",{"src":"/_next/static/chunks/3rv6zbsus014c.js","async":true}]
-15:["$","$L1e",null,{"children":["$","$1b",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
-9:300
-1f:null
-1d:true
-9:C
-e:"$undefined"
-b:"$undefined"
-8:"$undefined"
-1c:"$undefined"
-16:"$undefined"
+14:["$","a",null,{"className":"editorial-back","href":"/events/#gallery-wall","children":"Back to the gallery"}]
+15:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/20ugdeyavvf-l.css","precedence":"next"}]
+16:["$","script","script-0",{"src":"/_next/static/chunks/3rv6zbsus014c.js","async":true}]
+17:["$","$L20",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@21"}]}]
+b:300
+21:null
+1f:true
+b:C
+10:"$undefined"
+d:"$undefined"
+a:"$undefined"
+1e:"$undefined"
+18:"$undefined"

@@ -1,7 +1,7 @@
-:HL["/_next/static/chunks/3dm3tgdf4xc5v.css","style"]
+:HL["/_next/static/chunks/3ll58355_j4a7.css","style"]
 :HC["/",""]
-:HL["/_next/static/chunks/2kxp4atuo8uu2.css","style"]
+:HL["/_next/static/chunks/047g-a3hrsyzh.css","style"]
 :HL["/covers/garden.webp","image",{"fetchPriority":"high"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"section","t":"d","k":"recipes","s":["events","style-guide"]},"h":131168,"c":"$Q2"}]]
-0:{"b":"IMwP2pmSAYeQT6EZ9l4Wb","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"hoSM7NX3dXMalGnpOQYvq","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
