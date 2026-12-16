@@ -1,40 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 286 166">
-<title>Painted olive recipe book on linen</title>
+<title>Closed olive recipe book resting on Chardin’s tablecloth</title>
 <defs>
- <linearGradient id="cloth" x2=".84" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#7c795a"/><stop offset=".29" stop-color="#63634a"/><stop offset=".63" stop-color="#575740"/><stop offset="1" stop-color="#373b2d"/></linearGradient>
- <linearGradient id="paper" x1=".1" y1="0" x2=".88" y2="1"><stop stop-color="#9a8a68"/><stop offset=".42" stop-color="#c5b592"/><stop offset=".72" stop-color="#b6a484"/><stop offset="1" stop-color="#7c6e53"/></linearGradient>
- <linearGradient id="ribbon" x2=".66" y2="1"><stop stop-color="#9b6d51"/><stop offset=".51" stop-color="#915d45"/><stop offset="1" stop-color="#583d30"/></linearGradient>
- <filter id="soft" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="2.3"/></filter>
- <filter id="pigment" x="-8%" y="-14%" width="116%" height="128%" color-interpolation-filters="sRGB">
-  <feTurbulence type="fractalNoise" baseFrequency=".065 .128" numOctaves="3" seed="37" result="bristle"/>
-  <feDisplacementMap in="SourceGraphic" in2="bristle" scale="4.1" xChannelSelector="R" yChannelSelector="G" result="rough"/>
-  <feColorMatrix in="bristle" type="matrix" values=".27 0 0 0 .29 .25 0 0 0 .27 .19 0 0 0 .23 0 0 0 .45 0" result="color"/>
-  <feComposite in="color" in2="rough" operator="in" result="wash"/>
-  <feBlend in="wash" in2="rough" mode="soft-light"/>
-  <feGaussianBlur stdDeviation=".36"/>
- </filter>
- <path id="upper" d="M27 100 Q23 97 29 91 L78 64 Q84 60 95 58 L225 31 Q234 28 239 34 L263 58 Q267 63 260 66 L63 119 Q55 121 49 117 Z"/>
- <clipPath id="edges"><use href="#upper"/></clipPath>
+  <linearGradient id="cloth" x1="67" y1="92" x2="214" y2="133" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#777451"/><stop offset=".42" stop-color="#666544"/><stop offset="1" stop-color="#51533a"/>
+  </linearGradient>
+  <linearGradient id="leaves" x1="94" x2="242" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#a79875"/><stop offset=".68" stop-color="#beb08e"/><stop offset="1" stop-color="#9f8c68"/>
+  </linearGradient>
+  <filter id="broad" x="-25%" y="-45%" width="172%" height="202%"><feGaussianBlur stdDeviation="5"/></filter>
+  <filter id="contact" x="-12%" y="-43%" width="126%" height="197%"><feGaussianBlur stdDeviation="1.65"/></filter>
+  <filter id="brush" x="-6%" y="-13%" width="112%" height="126%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency=".087 .19" numOctaves="2" seed="37" result="grain"/>
+    <feColorMatrix in="grain" values=".71 0 0 0 .12 .69 0 0 0 .11 .53 0 0 0 .09 0 0 0 .35 0" result="tint"/>
+    <feComposite in="tint" in2="SourceGraphic" operator="in" result="texture"/>
+    <feBlend in="SourceGraphic" in2="texture" mode="soft-light"/>
+    <feGaussianBlur stdDeviation=".32"/>
+  </filter>
 </defs>
-<path d="M18 107 78 70 226 37 278 68 277 90 83 145 43 137Z" fill="#332c26" opacity=".37" filter="url(#soft)"/>
-<path d="m24 101 39 20 199-54 1 14-197 56-44-24z" fill="#3b392c" opacity=".86" filter="url(#soft)"/>
-<g filter="url(#pigment)">
- <path d="M26 98 L56 109 263 59 266 78 Q264 82 256 85 L65 137 Q59 139 52 135 L26 119 Q20 112 26 98Z" fill="#3c3e2f"/>
- <path d="M29 97 61 114 261 60 262 77 62 132 29 114Z" fill="url(#paper)"/>
- <g fill="none" stroke-linecap="round">
-  <path d="m27 104 33 18 200-55m-230 41 31 17 198-54m-226 43 29 15 185-51" stroke="#6e6046" stroke-width="1.15" opacity=".66"/>
-  <path d="m70 120 145-40m-143 47 172-47" stroke="#e0ceaa" stroke-width="1.65" opacity=".61"/>
- </g>
- <path d="M164 99 Q169 106 167 113 Q166 121 186 129 L185 124 192 124 Q179 118 180 109 L177 94Z" fill="url(#ribbon)"/>
- <use href="#upper" fill="url(#cloth)"/>
- <g clip-path="url(#edges)" fill="none" stroke-linecap="round">
-  <path d="M39 100 100 56 M49 104 Q87 76 111 59 M82 96 135 54 M167 81 234 62 M188 66 218 56 M114 58l82-19 M120 66l106-22 M104 86l97-26" stroke="#a49a67" stroke-width="4" opacity=".19" filter="url(#soft)"/>
-  <path d="M26 100 59 121 264 64M80 63q8-4 21-7l127-27" stroke="#c7ae7c" stroke-width="2.4" opacity=".6"/>
-  <path d="M28 96 86 60m-48 41L96 60M48 104l60-43" stroke="#969069" stroke-width="4.4" opacity=".36"/>
-  <path d="m65 104 156-39m-102-10 93-20" stroke="#322f25" stroke-width="2.2" opacity=".22"/>
- </g>
- <path d="m110 72 54-16 27 10-67 22-17-10z" fill="#b3a381" opacity=".72"/>
- <path d="m109 73 55-15 22 8-60 19-16-8" stroke="#d8c59b" opacity=".46" stroke-width="1.5" fill="none"/>
- <path d="m125 75 37-12m-30 14 27-9" stroke="#645342" stroke-width="1.7" opacity=".67" stroke-linecap="round"/>
+<!-- Shared corners A=(45,100), B=(184,81), C=(246,119), D=(91,140).
+     The two visible upright faces drop straight down from A–D and D–C. -->
+<path d="M46 109 185 90 255 126 263 134 100 157 84 155Z" fill="#504738" opacity=".25" filter="url(#broad)"/>
+<path d="M45 107 92 147 247 126 252 130 93 152 47 113Z" fill="#514738" opacity=".55" filter="url(#contact)"/>
+<g filter="url(#brush)">
+  <!-- Spine and fore-edge share one corner; no offset rear edges or exposed back cover. -->
+  <path d="M45 100 91 140 91 148 45 108Z" fill="#55583b"/>
+  <path d="M91 140 246 119 246 127 91 148Z" fill="#54563d"/>
+  <path d="M93 141 244 121 244 125 93 146Z" fill="url(#leaves)"/>
+  <path d="m96 144 145-20" stroke="#77684d" stroke-width=".75" opacity=".65"/>
+  <path d="M156 136q3 1 8 3t12 3l-3 1.5 1 1.4q-8-.5-12-2.4t-9-2.5Z" fill="#95644b"/>
+  <path d="M45 100 183 81 Q184 81 186 82 L246 119 92 140 Q91 140 90 139Z" fill="url(#cloth)"/>
+  <path d="M47 100 184 82M92 139 244 119" fill="none" stroke="#c4b88c" stroke-width="1.05" opacity=".43"/>
+  <path d="M51 100 96 139" stroke="#a49b6c" stroke-width="4" opacity=".20"/>
+  <path d="m61 102 67-10m-42 21 42-6m57 9 39-5m-95 18 62-9" fill="none" stroke="#969065" stroke-width="2.3" opacity=".22" stroke-linecap="round"/>
+  <path d="m109 103 47-6.6 22 14.1-48 6.7Z" fill="#ae9e7b" opacity=".83"/>
+  <path d="m123 106 29-4m-23 8 23-3" fill="none" stroke="#675840" stroke-width="1.15" stroke-linecap="round" opacity=".7"/>
 </g>
 </svg>
