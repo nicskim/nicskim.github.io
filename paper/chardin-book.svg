@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 286 166">
-<title>Open recipe book with gently curved leaves, resting on Chardin’s linen</title>
+<title>An open recipe book laid face down, with olive covers up and pages resting on Chardin’s linen</title>
 <defs>
-  <linearGradient id="leftLeaf" x1="60" y1="111" x2="141" y2="117" gradientUnits="userSpaceOnUse">
-    <stop stop-color="#c6b48d"/><stop offset=".30" stop-color="#e2d3ae"/><stop offset=".77" stop-color="#cdc09e"/><stop offset="1" stop-color="#948367"/>
+  <linearGradient id="backCover" x1="60" y1="111" x2="141" y2="117" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#6b6c4d"/><stop offset=".30" stop-color="#81805c"/><stop offset=".77" stop-color="#626448"/><stop offset="1" stop-color="#444734"/>
   </linearGradient>
-  <linearGradient id="rightLeaf" x1="124" y1="113" x2="232" y2="118" gradientUnits="userSpaceOnUse">
-    <stop stop-color="#887356"/><stop offset=".25" stop-color="#c9b996"/><stop offset=".57" stop-color="#e1d0ac"/><stop offset="1" stop-color="#cfbd96"/>
+  <linearGradient id="frontCover" x1="124" y1="113" x2="232" y2="118" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#3c4130"/><stop offset=".25" stop-color="#62664b"/><stop offset=".57" stop-color="#7c7f58"/><stop offset="1" stop-color="#64674a"/>
   </linearGradient>
   <linearGradient id="paperEdge" x1="0" y1="0" x2="0" y2="1">
     <stop stop-color="#b2a180"/><stop offset=".63" stop-color="#cabc99"/><stop offset="1" stop-color="#8e7b5c"/>
@@ -32,14 +32,15 @@
     <path d="M49 138Q73 146 91 141Q112 132 120 135M50 141Q73 149 90 144Q111 138 117 136"/>
     <path d="M124 135Q160 152 234 143M126 138Q165 155 232 146"/>
   </g>
-  <!-- Two upper surfaces meet on one raised fold, not a polygonal front corner. -->
-  <path d="M46 134Q62 117 81 101Q104 102 117 98Q133 93 147 80Q137 105 122 133Q112 129 98 136Q78 146 46 134Z" fill="url(#leftLeaf)"/>
-  <path d="M147 80Q155 94 179 99Q213 107 249 103Q246 122 237 140Q197 147 165 142Q137 138 122 133Q135 108 147 80Z" fill="url(#rightLeaf)"/>
+  <!-- The outside covers face up; paper shows only along the low edges. -->
+  <path d="M46 134Q62 117 81 101Q104 102 117 98Q133 93 147 80Q137 105 122 133Q112 129 98 136Q78 146 46 134Z" fill="url(#backCover)"/>
+  <path d="M147 80Q155 94 179 99Q213 107 249 103Q246 122 237 140Q197 147 165 142Q137 138 122 133Q135 108 147 80Z" fill="url(#frontCover)"/>
   <path d="M147 81Q139 103 122 133" fill="none" stroke="#625743" opacity=".45" stroke-width="1.1"/>
-  <path d="M48 134Q79 143 99 135Q111 130 119 132M125 133Q153 147 235 140" fill="none" stroke="#f1e2c1" stroke-width="1.25" opacity=".78" stroke-linecap="round"/>
-  <g fill="none" stroke="#766c51" stroke-linecap="round">
-    <path d="M79 116Q106 117 125 105M75 120Q104 121 123 109M73 124Q100 125 120 113M70 128Q94 131 117 118" stroke-width="1.45" opacity=".55"/>
-    <path d="M153 101Q179 114 227 113M151 107Q169 117 208 118M147 112Q174 124 223 122M143 118Q162 127 202 128M141 123Q167 134 220 131" stroke-width="1.45" opacity=".52"/>
-  </g>
+  <path d="M48 134Q79 143 99 135Q111 130 119 132M125 133Q153 147 235 140" fill="none" stroke="#a7a47b" stroke-width="1.25" opacity=".78" stroke-linecap="round"/>
+  <path d="M74 117Q94 120 113 111L103 121Q87 129 66 126Z" fill="#c3ad82" opacity=".58"/>
+  <path d="M76 121Q86 121 96 117M78 123q9 0 15-3" fill="none" stroke="#514d38" stroke-width="1" opacity=".53"/>
+  <path d="M155 94Q176 113 226 110L218 126Q178 129 147 115Z" fill="#898b61" opacity=".57"/>
+  <path d="M158 105Q179 118 208 117M156 110Q173 121 193 121" fill="none" stroke="#d2c8a0" stroke-width="1.35" opacity=".69" stroke-linecap="round"/>
+  <path d="M146 83Q141 106 123 133" fill="none" stroke="#454a33" stroke-width="2.2" opacity=".77"/>
 </g>
 </svg>
