@@ -1,46 +1,44 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 286 166">
-<title>An open recipe book laid face down, with olive covers up and pages resting on Chardin’s linen</title>
+<title>Face-down recipe book with bowed covers and weight on the linen</title>
 <defs>
-  <linearGradient id="backCover" x1="60" y1="111" x2="141" y2="117" gradientUnits="userSpaceOnUse">
-    <stop stop-color="#6b6c4d"/><stop offset=".30" stop-color="#81805c"/><stop offset=".77" stop-color="#626448"/><stop offset="1" stop-color="#444734"/>
-  </linearGradient>
-  <linearGradient id="frontCover" x1="124" y1="113" x2="232" y2="118" gradientUnits="userSpaceOnUse">
-    <stop stop-color="#3c4130"/><stop offset=".25" stop-color="#62664b"/><stop offset=".57" stop-color="#7c7f58"/><stop offset="1" stop-color="#64674a"/>
-  </linearGradient>
-  <linearGradient id="paperEdge" x1="0" y1="0" x2="0" y2="1">
-    <stop stop-color="#b2a180"/><stop offset=".63" stop-color="#cabc99"/><stop offset="1" stop-color="#8e7b5c"/>
-  </linearGradient>
-  <filter id="falloff" x="-25%" y="-75%" width="152%" height="250%"><feGaussianBlur stdDeviation="5"/></filter>
-  <filter id="contact" x="-15%" y="-55%" width="130%" height="210%"><feGaussianBlur stdDeviation="1.8"/></filter>
-  <filter id="grain" x="-4%" y="-10%" width="108%" height="120%" color-interpolation-filters="sRGB">
-    <feTurbulence type="fractalNoise" baseFrequency=".096 .22" numOctaves="2" seed="43" result="fiber"/>
-    <feColorMatrix in="fiber" values=".68 0 0 0 .17 .64 0 0 0 .13 .53 0 0 0 .10 0 0 0 .40 0" result="wash"/>
-    <feComposite in="wash" in2="SourceGraphic" operator="in" result="tint"/>
-    <feBlend in="SourceGraphic" in2="tint" mode="soft-light"/>
-    <feGaussianBlur stdDeviation=".32"/>
-  </filter>
+ <linearGradient id="oliveLeft" x1="72" y1="107" x2="155" y2="121" gradientUnits="userSpaceOnUse"><stop stop-color="#797b58"/><stop offset=".53" stop-color="#6c7050"/><stop offset=".8" stop-color="#66694a"/><stop offset="1" stop-color="#52563c"/></linearGradient>
+ <linearGradient id="oliveRight" x1="139" y1="107" x2="225" y2="136" gradientUnits="userSpaceOnUse"><stop stop-color="#777951"/><stop offset=".23" stop-color="#85845b"/><stop offset=".55" stop-color="#737552"/><stop offset="1" stop-color="#5e6447"/></linearGradient>
+ <linearGradient id="paper" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#a28f6c"/><stop offset=".44" stop-color="#c9b995"/><stop offset="1" stop-color="#8d7c5e"/></linearGradient>
+ <linearGradient id="board" x1="0" x2="1" y1="0" y2="0"><stop stop-color="#55583b"/><stop offset=".8" stop-color="#434931"/><stop offset="1" stop-color="#343a2a"/></linearGradient>
+ <filter id="air" x="-25%" width="175%" y="-180%" height="440%"><feGaussianBlur stdDeviation="3.45"/></filter>
+ <filter id="contact" x="-12%" width="130%" y="-160%" height="430%"><feGaussianBlur stdDeviation="1.07"/></filter>
+ <filter id="paint" x="-5%" width="110%" y="-10%" height="120%" color-interpolation-filters="sRGB">
+  <feTurbulence type="fractalNoise" baseFrequency=".13 .18" numOctaves="2" seed="46" result="cloth"/>
+  <feColorMatrix in="cloth" values=".67 0 0 0 .14 .64 0 0 0 .13 .57 0 0 0 .09 0 0 0 .44 0" result="value"/>
+  <feComposite in="value" in2="SourceGraphic" operator="in" result="grained"/>
+  <feBlend in="SourceGraphic" in2="grained" mode="soft-light"/>
+  <feGaussianBlur stdDeviation=".25"/>
+ </filter>
+ <path id="left" d="M43 130 L73 85 C107 91 132 92 153 82 L135 120 C113 116 87 124 47 132 Q44 132 43 130Z"/>
+ <path id="right" d="M153 82 C172 89 197 91 247 101 L241 139 Q239 141 236 141 C194 131 155 123 135 120Z"/>
+ <clipPath id="coverClip"><use href="#left"/><use href="#right"/></clipPath>
 </defs>
-<!-- The two overlapping page blocks return to the linen at their outer corners. -->
-<path d="M48 135Q83 146 121 140Q173 157 241 147Q246 151 240 153Q165 165 118 149Q85 158 52 149Z" fill="#554b3a" opacity=".28" filter="url(#falloff)"/>
-<path d="M47 139Q89 151 121 140Q157 154 236 147L239 151Q161 159 120 146Q88 157 48 144Z" fill="#504534" opacity=".58" filter="url(#contact)"/>
-<g filter="url(#grain)">
-  <!-- Dark cloth binding is a narrow lip under the two sets of pages. -->
-  <path d="M44 135Q77 145 121 135Q163 151 238 141L233 149Q168 158 120 143Q82 155 47 144Z" fill="#53563b"/>
-  <path d="M46 134Q75 143 89 137Q111 126 122 133Q108 146 88 148Q67 149 48 142Z" fill="url(#paperEdge)"/>
-  <path d="M122 133Q138 141 164 142Q200 146 237 140L233 147Q184 155 149 147Q129 143 121 140Z" fill="url(#paperEdge)"/>
-  <g fill="none" stroke="#796849" opacity=".50" stroke-width="1.05" stroke-linecap="round">
-    <path d="M49 138Q73 146 91 141Q112 132 120 135M50 141Q73 149 90 144Q111 138 117 136"/>
-    <path d="M124 135Q160 152 234 143M126 138Q165 155 232 146"/>
-  </g>
-  <!-- The outside covers face up; paper shows only along the low edges. -->
-  <path d="M46 134Q62 117 81 101Q104 102 117 98Q133 93 147 80Q137 105 122 133Q112 129 98 136Q78 146 46 134Z" fill="url(#backCover)"/>
-  <path d="M147 80Q155 94 179 99Q213 107 249 103Q246 122 237 140Q197 147 165 142Q137 138 122 133Q135 108 147 80Z" fill="url(#frontCover)"/>
-  <path d="M147 81Q139 103 122 133" fill="none" stroke="#625743" opacity=".45" stroke-width="1.1"/>
-  <path d="M48 134Q79 143 99 135Q111 130 119 132M125 133Q153 147 235 140" fill="none" stroke="#a7a47b" stroke-width="1.25" opacity=".78" stroke-linecap="round"/>
-  <path d="M74 117Q94 120 113 111L103 121Q87 129 66 126Z" fill="#c3ad82" opacity=".58"/>
-  <path d="M76 121Q86 121 96 117M78 123q9 0 15-3" fill="none" stroke="#514d38" stroke-width="1" opacity=".53"/>
-  <path d="M155 94Q176 113 226 110L218 126Q178 129 147 115Z" fill="#898b61" opacity=".57"/>
-  <path d="M158 105Q179 118 208 117M156 110Q173 121 193 121" fill="none" stroke="#d2c8a0" stroke-width="1.35" opacity=".69" stroke-linecap="round"/>
-  <path d="M146 83Q141 106 123 133" fill="none" stroke="#454a33" stroke-width="2.2" opacity=".77"/>
+<!-- Cast shadow falls the same way as the knife. The closer stroke is concentrated under the two footings. -->
+<path d="M45 143Q83 138 124 136Q143 131 158 137L247 148Q257 150 259 155L243 156Q187 151 150 142Q137 141 120 143L56 149Z" fill="#544b3f" opacity=".28" filter="url(#air)"/>
+<path d="M44 141Q71 139 103 135L111 134 104 137 53 145 45 144Z M162 137Q194 140 239 151L245 151 245 154 237 154 176 142Z" fill="#443d32" opacity=".74" filter="url(#contact)"/>
+<!-- Warm page edges: each block visibly thickens where it bears against the cloth. -->
+<g filter="url(#paint)">
+ <path d="M43 130 Q48 131 55 129 C82 124 111 117 135 120 L133 133 C116 130 87 140 49 144 Q45 144 44 141Z" fill="url(#paper)"/>
+ <path d="M135 120 C159 123 198 132 240 140 L239 153 C204 150 163 135 133 133Z" fill="url(#paper)"/>
+ <path d="M240 140 L247 101 248 106 241 151 239 153Z" fill="#8c7e62"/>
+ <path d="M49 139C87 135 112 125 134 127C161 129 199 142 238 148 M49 142C86 138 112 129 133 130C158 132 204 146 238 151" fill="none" stroke="#726448" stroke-width=".96" opacity=".68"/>
+ <path d="M51 143C86 140 108 132 128 132M146 134C176 140 207 149 236 152" stroke="#e4d3ad" stroke-width="1.2" opacity=".65" fill="none"/>
+ <path d="M130 132q4-1 8 1 3 3 7 5l-4 .8-2 2q-4-2-9-8Z" fill="#87553d"/>
+ <path d="M43 130 L73 85 C107 91 132 92 153 82 C172 89 197 91 247 101 L241 140 238 143 C201 135 159 126 134 122 C112 119 85 128 47 135Z" fill="url(#board)"/>
+ <use href="#left" fill="url(#oliveLeft)"/>
+ <use href="#right" fill="url(#oliveRight)"/>
+ <g clip-path="url(#coverClip)" fill="none" stroke-linecap="round">
+   <path d="M50 127 L76 89 C102 93 123 95 144 89 M157 87 C181 97 209 97 243 104 L237 137" stroke="#c2b88b" stroke-width="1.15" opacity=".44"/>
+   <path d="M62 125q27-2 44-9M73 112l25-3M160 105q27 11 62 14 M159 113q20 7 55 10" stroke="#b5ac7e" stroke-width="2" opacity=".19"/>
+ </g>
+ <path d="M153 82L135 120" stroke="#41472e" stroke-width="1.6" opacity=".59"/>
+ <path d="M154.5 84 L138 118" stroke="#aaa77a" stroke-width="1.2" opacity=".57"/>
+ <path d="M176 107Q192 112 213 115L210 122Q191 118 173 114Z" fill="#c4b286" opacity=".69"/>
+ <path d="M180 111l20 5" stroke="#6c5d43" stroke-width="1.15" stroke-linecap="round" opacity=".59"/>
 </g>
 </svg>
