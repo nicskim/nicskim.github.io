@@ -21,5 +21,55 @@
     0.7603921568627451,
     0.7584313725490196,
     0.7054901960784313
+  ],
+  "props": [
+    {
+      "id": "apple",
+      "sheet": "apple-sheet.webp",
+      "still": "apple-still.webp",
+      "uv": [
+        0.354,
+        0.466
+      ],
+      "depth": 9.31,
+      "scale": [
+        0.143,
+        0.143
+      ],
+      "phase": 0.17,
+      "attach": 0.57
+    },
+    {
+      "id": "rosemary",
+      "sheet": "rosemary-sheet.webp",
+      "still": "rosemary-still.webp",
+      "uv": [
+        0.582,
+        0.748
+      ],
+      "depth": 6.31,
+      "scale": [
+        0.21,
+        0.23
+      ],
+      "phase": 0.46,
+      "attach": 0.82
+    },
+    {
+      "id": "hoop",
+      "sheet": "hoop-sheet.webp",
+      "still": "hoop-still.webp",
+      "uv": [
+        0.399,
+        0.888
+      ],
+      "depth": 4.98,
+      "scale": [
+        0.32,
+        0.48
+      ],
+      "phase": 0.74,
+      "attach": 0.81
+    }
   ]
 }

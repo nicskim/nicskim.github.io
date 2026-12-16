@@ -1,5 +1,5 @@
-:HL["/_next/static/chunks/2wulxm7bzc00z.css","style"]
+:HL["/_next/static/chunks/2zk8au4qldmfd.css","style"]
 :HL["/covers/garden.webp","image",{"fetchPriority":"high"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"cQF6syzBc0r_HRUBlUqjl","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"Lr9hN8QpO31P4wtjEMN2k","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
