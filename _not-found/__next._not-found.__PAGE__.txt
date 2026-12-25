@@ -1,32 +1,5 @@
 1:"$Sreact.fragment"
-2:"/_next/static/chunks/2jwefitf4ls9o.js"
-3:"/_next/static/chunks/2mot4-ujuzm1l.js"
-4:"GardenFlightRoot"
-5:I[34256,["$2","$3"],"$4"]
-6:I[48303,["$2","$3"],"SiteHeader"]
-7:I[87309,["$2","$3"],"EditorialMotion"]
-8:I[39756,["$2","$3"],"default"]
-9:I[37457,["$2","$3"],"default"]
-a:I[22016,["$2","$3"],""]
-11:I[97367,["$2","$3"],"OutletBoundary"]
-12:"$Sreact.suspense"
-15:"ViewportBoundary"
-16:I[97367,["$2","$3"],"$15"]
-17:"MetadataBoundary"
-18:I[97367,["$2","$3"],"$17"]
-:HL["/_next/static/chunks/2zk8au4qldmfd.css","style"]
-:HL["/covers/garden.webp","image",{"fetchPriority":"high"}]
-c:X
-f:X
-f:C
-10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"painted-section","style":{"--page-art":"url(\"/covers/garden.webp\")","--page-focus":"center 56%"},"children":[["$","section",null,{"className":"editorial-cover","aria-labelledby":"cover-title","children":[["$","div",null,{"className":"cover-picture section-cover-picture","children":["$","img",null,{"decoding":"async","src":"/covers/garden.webp","alt":"","loading":"eager","fetchPriority":"high","style":{"objectPosition":"center 56%"}}]}],["$","div",null,{"className":"cover-copy section-cover-copy","children":[["$","h1",null,{"id":"cover-title","children":"Off the garden path"}],["$","p",null,{"children":"This page isn’t here anymore."}]]}],["$","a",null,{"className":"cover-scroll","href":"/","children":"Return to the garden"}]]}],["$","div",null,{"className":"shell","children":["$","p",null,{"className":"cover-credit meta","children":[["$","a",null,{"href":"https://www.artic.edu/artworks/16554","children":[["$","cite",null,{"children":"The Artist’s House at Argenteuil"}],", ","Claude Monet"]}]," · Art Institute of Chicago"]}]}]]}],null,["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$c"}}]]
-d:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@e","v":"$f","s":"$c"},"c":"$Q10"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2zk8au4qldmfd.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2jwefitf4ls9o.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2mot4-ujuzm1l.js","async":true}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L5",null,{"children":[["$","a",null,{"className":"skip-link button","href":"#main","children":"Skip to content"}],["$","$L6",null,{}],["$","$L7",null,{}],["$","main",null,{"id":"main","tabIndex":-1,"children":["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}],"notFound":[["$","div",null,{"className":"painted-section","style":{"--page-art":"url(\"/covers/garden.webp\")","--page-focus":"center 56%"},"children":[["$","section",null,{"className":"editorial-cover","aria-labelledby":"cover-title","children":[["$","div",null,{"className":"cover-picture section-cover-picture","children":["$","img",null,{"decoding":"async","src":"/covers/garden.webp","alt":"","loading":"eager","fetchPriority":"high","style":{"objectPosition":"center 56%"}}]}],["$","div",null,{"className":"cover-copy section-cover-copy","children":[["$","h1",null,{"id":"cover-title","children":"Off the garden path"}],["$","p",null,{"children":"This page isn’t here anymore."}]]}],["$","a",null,{"className":"cover-scroll","href":"/","children":"Return to the garden"}]]}],["$","div",null,{"className":"shell","children":["$","p",null,{"className":"cover-credit meta","children":[["$","a",null,{"href":"https://www.artic.edu/artworks/16554","children":[["$","cite",null,{"children":"The Artist’s House at Argenteuil"}],", ","Claude Monet"]}]," · Art Institute of Chicago"]}]}]]}],[]]}]}],["$","footer",null,{"className":"shell site-footer","children":[["$","div",null,{"children":[["$","$La",null,{"className":"wordmark","href":"/","children":"Nicole’s Notes"}],["$","p",null,{"className":"meta","children":["© ",2026," ","Nicole Kim"]}]]}],["$","nav",null,{"aria-label":"Footer","children":["$","ul",null,{"children":[[["$","li","recipes",{"children":["$","$La",null,{"href":"/recipes","children":"Recipes"}]}],["$","li","journal",{"children":["$","$La",null,{"href":"/journal","children":"Journal"}]}],["$","li","apples",{"children":["$","$La",null,{"href":"/apples","children":"Apples"}]}],["$","li","events",{"children":["$","$La",null,{"href":"/events","children":"Events"}]}],["$","li","about",{"children":["$","$La",null,{"href":"/about","children":"About"}]}],["$","li","subscribe",{"children":["$","$La",null,{"href":"/subscribe","children":"Subscribe"}]}]],["$","li",null,{"children":["$","span",null,{"className":"meta subdued","children":"RSS"}]}]]}]}]]}]]}]}]}]]}],"p":"$@b","v":null,"s":"$c"},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Nicole’s Notes"}],["$","meta","1",{"name":"description","content":"My notes on life, food, and people."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$c"}},"u":"$@1a","b":"vbOxsZpBnKsfI6138KVBA"}
-13:null
-c:300
-1a:true
-c:C
-e:"$undefined"
-b:"$undefined"
-19:"$undefined"
-14:"$undefined"
+2:I[97367,["/_next/static/chunks/5b7da18cf258325c.js","/_next/static/chunks/247eb132b7f7b574.js"],"OutletBoundary"]
+3:"$Sreact.suspense"
+0:{"buildId":"96K6f6UuoW_6oe6QmXIPF","rsc":["$","$1","c",{"children":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],null,["$","$L2",null,{"children":["$","$3",null,{"name":"Next.MetadataOutlet","children":"$@4"}]}]]}],"loading":null,"isPartial":false}
+4:null
