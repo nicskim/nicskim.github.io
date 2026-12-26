@@ -1,0 +1,3 @@
+:HL["/_next/static/chunks/ac17a20b3b0afdbd.css","style"]
+:HL["/_next/static/chunks/34809e52e2c1e6c7.css","style"]
+0:{"buildId":"Bj5oVxV_9nvxwh0Pq6WWq","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"apples","paramType":null,"paramKey":"apples","hasRuntimePrefetch":false,"slots":{"children":{"name":"list","paramType":null,"paramKey":"list","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
