@@ -1,4 +1,4 @@
 :HL["/_next/static/chunks/50745056123bf76c.css","style"]
-:HL["/_next/static/chunks/cd8310efcd33ed19.css","style"]
-:HL["/_next/static/chunks/794d6945a7d6f8e3.css","style"]
-0:{"buildId":"YD3qMHgxTd-o9Q-EClKFX","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"apples","paramType":null,"paramKey":"apples","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+:HL["/_next/static/chunks/240997b773c56f27.css","style"]
+:HL["/_next/static/chunks/c0d7314e909c3760.css","style"]
+0:{"buildId":"ivWY_0BXInyAwV-sBmIWW","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"apples","paramType":null,"paramKey":"apples","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}

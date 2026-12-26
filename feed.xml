@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Nicole’s Notes</title>
+    <link>https://nicskim.github.io/</link>
+    <atom:link href="https://nicskim.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>my notes on life, food, and people</description>
+    <language>en</language>
+    <item>
+      <title>Back Home!</title>
+      <link>https://nicskim.github.io/journal/back-home/</link>
+      <guid>https://nicskim.github.io/journal/back-home/</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+      <description>It&apos;s a funny thing to feel like a tourist in my hometown.</description>
+    </item>
+    <item>
+      <title>Finals Season</title>
+      <link>https://nicskim.github.io/journal/finals-season/</link>
+      <guid>https://nicskim.github.io/journal/finals-season/</guid>
+      <pubDate>Sun, 13 Dec 2026 12:00:00 GMT</pubDate>
+      <description>My thoughts in the middle of exams season...</description>
+    </item>
+  </channel>
+</rss>
