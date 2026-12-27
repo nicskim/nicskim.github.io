@@ -45,15 +45,15 @@
       "still": "rosemary-still.webp",
       "uv": [
         0.582,
-        0.748
+        0.7385
       ],
-      "depth": 6.31,
+      "depth": 5.8,
       "scale": [
-        0.21,
-        0.23
+        0.183,
+        0.183
       ],
       "phase": 0.46,
-      "attach": 0.82
+      "attach": 0.945
     },
     {
       "id": "hoop",
